@@ -5,6 +5,8 @@
 - app/配下に配置するディレクトリは、ルーティング目的以外であれば先頭にアンダースコア(_)を付与する
 ```
 src/
+ ├─ __tests__/
+ │   └─ sample.test.ts
  ├─ app/
  │   ├─ route1/
  │   │     ├─ _components/  # route1内でしか使用しないComponent
