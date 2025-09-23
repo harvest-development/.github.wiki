@@ -9,6 +9,8 @@ src/
  │   │     │    ├─ server/  # Server Component
  │   │     │    └─ client/  # Client Component
  │   │     ├─ _helpers/
+ │   │     ├─ sub-route1/
+ │   │     │    └─ page.tsx
  │   │     ├─ page.tsx 
  │   │     └─ layout.tsx
  │   ├─ route2/
