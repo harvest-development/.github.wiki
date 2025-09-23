@@ -1,14 +1,11 @@
-## React,Nextjs 実装規約
-
-### 変数命名規則
+## 変数命名規則
 - キャメルケース（camelCase） を基本とする。
 - 配列や関数名には意味のある接尾/接頭語を使う。\
   例: userList, isLoading, handleSubmit, fetchData
 - boolean 型には is, has, can を接頭語とする。\
   例: isOpen, hasPermission, canSubmit
 
----
-### Components (*.tsx)
+## Components (*.tsx)
 -	大文字始まりのパスカルケース（PascalCase）を使用。
 -	命名は 目的+要素タイプ の形式。\
   例: UserSelect.tsx, LoginButton.tsx
@@ -25,32 +22,30 @@
       </Block>
     </Container>
     ```
----
-### Hooks (use*.ts)
-#### 🗂️ファイル名
+
+## Hooks
+### 🗂️ファイル名
 - use で始めるキャメルケース（camelCase）形式。\
   例: useAuth.ts, useFetchUser.ts
-#### ✏️変数名（Hooks名）
+### ✏️変数名（Hooks名）
 - use で始まるキャメルケース
-#### 🚫制約事項
+### 🚫制約事項
 - 1ファイル1Hooks
 - returnの型はObjectとする。
 
----
-### Constants (*.ts)
-#### 🗂️ファイル名
+## Constants (*.ts)
+### 🗂️ファイル名
 - キャメルケースで記述。定数の内容に基づいた命名。\
   例: apiRoutes.ts, formDefaults.ts
-#### ✏️変数名
+### ✏️変数名
 - UPPER_SNAKE_CASE。
 - ${目的}_${データ種別を示す文字列} \
   例: GLOBAL_MENU_LIST, SIMULATION_PARAMETER_LIST
-#### 🚫制約事項
+### 🚫制約事項
 - Objectを定数とする場合は、`as const` をつけること
 
----
-### Utils / Helpers / Lib (*.ts)
-#### 🗂️ファイル名
+## Utils / Helpers / Lib (*.ts)
+### 🗂️ファイル名
 - 原則として、ファイル名は名詞または名詞句（目的・カテゴリ名）とする。
 
 命名例:
