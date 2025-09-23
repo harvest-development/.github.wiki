@@ -1,5 +1,6 @@
 ## ディレクトリ構成
 ### Nextjs
+AppRouterを使用時する
 ```
 src/
  ├─ app/
