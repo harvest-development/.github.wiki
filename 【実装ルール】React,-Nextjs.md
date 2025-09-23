@@ -27,7 +27,7 @@ src/
  │   ├─ layout.tsx
  │   └─ page.tsx
  ├─ libs/                   # Nextjs,React以外のAPIを使用するモジュール群
- │   ├─ webapi-client/
+ │   ├─ web-api-client/
  │   ├─ storage-client/
  │   ...
  ├─ utils/                  # どこでも使用可能な共通処理
