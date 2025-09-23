@@ -43,12 +43,13 @@ src/
   例: isOpen, hasPermission, canSubmit
 
 ## Components (*.tsx)
--	大文字始まりのパスカルケース（PascalCase）を使用。
--	命名は 目的+要素タイプ の形式。\
-  例: UserSelect.tsx, LoginButton.tsx
-- 要素タイプの省略はなし。例えば、doBtn.tsxではなく、doButton.tsxとする。
-- 異なるコンポーネントを保持するコンポーネントは、`${目的}+${主の要素タイプ}+With+${副の要素タイプ}`とする。
-  例: RadioWithLabel.tsx
+### 🗂️ファイル名
+- 大文字始まりのパスカルケース（PascalCase）を使用。
+- 命名は 目的+要素タイプ の形式。\
+  例: `UserSelect.tsx`, `LoginButton.tsx`
+- 要素タイプの省略はなし。例えば、doBtn.tsxではなく、`doButton.tsx`とする。
+- 異なるコンポーネントを保持するコンポーネントは、`${目的}+${主の要素タイプ}+With+${副の要素タイプ}`とする。\
+  例: `RadioWithLabel.tsx`
 - 複数コンポーネントを組み合わせたコンポーネントは、`${目的}+[Block|Container]`とする。
   - スコープ範囲の大きいものは Container > Block となります。
     ```jsx
@@ -63,7 +64,7 @@ src/
 ## Hooks
 ### 🗂️ファイル名
 - use で始めるキャメルケース（camelCase）形式。\
-  例: useAuth.ts, useFetchUser.ts
+  例: `useAuth.ts`, `useFetchUser.ts`
 ### ✏️変数名（Hooks名）
 - use で始まるキャメルケース
 ### 🚫制約事項
@@ -73,7 +74,7 @@ src/
 ## Constants (*.ts)
 ### 🗂️ファイル名
 - キャメルケースで記述。定数の内容に基づいた命名。\
-  例: apiRoutes.ts, formDefaults.ts
+  例: `apiRoutes.ts`, `formDefaults.ts`
 ### ✏️変数名
 - UPPER_SNAKE_CASE。
 - ${目的}_${データ種別を示す文字列} \
