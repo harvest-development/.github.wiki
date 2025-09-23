@@ -1,3 +1,33 @@
+## ディレクトリ構成
+### Nextjs
+```
+src/
+ ├─ app/
+ │   ├─ route1/
+ │   │     ├─ _components/  # route1内でしか使用しないComponent
+ │   │     │    ├─ server/  # Server Component
+ │   │     │    └─ client/  # Client Component
+ │   │     ├─ _helpers/
+ │   │     ├─ page.tsx 
+ │   │     └─ layout.tsx
+ │   ├─ route2/
+ │   │     └─ page.tsx
+ │   ├─ _components/        # Rootで使用するComponent
+ │   │     ├─ server/
+ │   │     └─ client/
+ │   ├─ _constants/         # Component内で使用する定数
+ │   ├─ globals.css
+ │   ├─ layout.tsx
+ │   └─ page.tsx
+ ├─ libs/                   # Nextjs,React以外のAPIを使用するモジュール群
+ │   ├─ api-client/
+ │   ├─ storage-client/
+ │   ...
+ ├─ utils/                  # どこでも使用可能な共通処理
+ │   ├─ styleUtils.ts
+ │
+```
+
 ## 変数命名規則
 - キャメルケース（camelCase） を基本とする。
 - 配列や関数名には意味のある接尾/接頭語を使う。\
