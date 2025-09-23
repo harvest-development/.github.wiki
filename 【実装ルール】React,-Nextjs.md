@@ -15,6 +15,8 @@ src/
  │   │     └─ page.tsx
  │   ├─ _components/        # Rootで使用するComponent
  │   │     ├─ server/
+ │   │     │    ├─ layout/
+ │   │     │    └─ ui/
  │   │     └─ client/
  │   ├─ _constants/         # Component内で使用する定数
  │   ├─ globals.css
